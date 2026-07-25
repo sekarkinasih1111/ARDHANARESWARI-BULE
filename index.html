@@ -8,17 +8,17 @@
 @import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Work+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap');
 
 :root{
-  --ink:#14213D;
-  --ink-soft:rgba(20,33,61,0.62);
-  --paper:#EDE4D3;
-  --paper-hi:#F7F2E7;
-  --rose:#B23A48;
-  --rose-soft:#E9CDD0;
-  --teal:#1F5C5B;
-  --teal-soft:#CBDEDC;
-  --gold:#C9A227;
-  --gold-soft: rgba(201,162,39,0.18);
-  --line: rgba(20,33,61,0.14);
+  --ink:#1A0E14;
+  --ink-soft:rgba(26,14,20,0.64);
+  --paper:#FCEEF3;
+  --paper-hi:#FFF7FA;
+  --rose:#C21858;
+  --rose-soft:#F6CEDE;
+  --teal:#7A0B34;
+  --teal-soft:#F0D3DE;
+  --gold:#B5637A;
+  --gold-soft: rgba(181,99,122,0.18);
+  --line: rgba(26,14,20,0.14);
   --font-display: 'Fraunces', serif;
   --font-body: 'Work Sans', sans-serif;
   --font-mono: 'IBM Plex Mono', monospace;
@@ -27,12 +27,13 @@
 *{box-sizing:border-box;}
 html,body{margin:0;padding:0;}
 body{
-  background: var(--paper);
+  background: radial-gradient(1200px 600px at 50% -10%, #3a0e1f 0%, #1A0E14 45%, #1A0E14 100%) fixed;
   color: var(--ink);
   font-family: var(--font-body);
   line-height:1.5;
   -webkit-font-smoothing:antialiased;
 }
+.wrap{ background: var(--paper); border-radius: 22px; box-shadow: 0 30px 80px rgba(0,0,0,0.45); }
 
 .wrap{
   max-width: 920px;
@@ -82,6 +83,10 @@ h1.title{
   line-height: 1.05;
   margin: 18px 0 14px;
   letter-spacing: -0.01em;
+  background: linear-gradient(120deg, var(--ink) 30%, var(--rose) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
 }
 .subtitle{
   max-width: 56ch;
@@ -110,9 +115,10 @@ h1.title{
   font-size: 11px;
   letter-spacing: 0.2em;
   text-transform: uppercase;
-  color: var(--gold);
+  color: var(--rose);
   margin: 0 0 30px;
 }
+.tagline::before, .tagline::after{ content:'♥'; color: var(--gold); margin: 0 8px; }
 .philosophy-note{
   font-family: var(--font-mono);
   font-size: 12.5px;
@@ -253,7 +259,7 @@ button.cta{
   cursor:pointer;
   transition: transform 0.15s ease, background 0.2s ease;
 }
-button.cta:hover{ background:#0d1730; transform: translateY(-1px); }
+button.cta:hover{ background:#3a0e1f; transform: translateY(-1px); }
 button.cta:active{ transform: translateY(0); }
 button.cta:focus-visible{ outline: 2px solid var(--gold); outline-offset:3px; }
 
@@ -296,7 +302,7 @@ button.cta:focus-visible{ outline: 2px solid var(--gold); outline-offset:3px; }
   background: var(--gold);
   color: var(--ink);
 }
-#sticky-cta button.cta:hover{ background:#dbb437; }
+#sticky-cta button.cta:hover{ background:#d98aa3; }
 @media (max-width:520px){
   #sticky-cta .sticky-copy b{ font-size:13.5px; }
 }
